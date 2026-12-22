@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'freshprep-shell-v1';
+const SHELL_CACHE = 'freshprep-shell-v2';
 const SCANS_CACHE = 'freshprep-scans-v1';
 const RUNTIME_CACHE = 'freshprep-runtime-v1';
 
@@ -64,7 +64,7 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() =>
-          caches.match(req).then((cached) => cached || caches.match('./index.html'))
+          caches.match(req, { ignoreSearch: true }).then((cached) => cached || caches.match('./index.html'))
         )
     );
     return;
