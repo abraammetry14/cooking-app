@@ -119,10 +119,11 @@
       </div>
 
       <div class="flex flex-col md:flex-row gap-3 mb-4">
-        <input id="find-search" type="text" placeholder="Search English or Arabic (e.g., kofta, كفتة, salmon, cake)..." oninput="renderFindMeals()" class="flex-1 px-4 py-2.5 bg-white border border-stone-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sage-500/30 focus:border-sage-500 shadow-sm" />
+        <input id="find-search" type="text" placeholder="Search recipes or ingredients (comma-separated: chicken, garlic, lemon or جمبري, أرز)..." oninput="renderFindMeals()" class="flex-1 px-4 py-2.5 bg-white border border-stone-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-sage-500/30 focus:border-sage-500 shadow-sm" />
         <select id="find-category" onchange="renderFindMeals()" class="px-3.5 py-2.5 bg-white border border-stone-200 rounded-xl text-sm font-medium text-stone-700 shadow-sm">
           <option value="All">All Categories</option>
           <option value="Traditional">Traditional (Family Classics)</option>
+          <option value="Fasting">Fasting (صيامي)</option>
           <option value="Favorites">♥ Favorites</option>
           <option value="Meals">Meals</option>
           <option value="Seafood">Seafood</option>
@@ -147,6 +148,7 @@
         </label>
       </div>
 
+      <div id="find-active-terms" class="hidden flex flex-wrap items-center gap-1.5 mb-3"></div>
       <div id="find-recipes-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
       <div id="find-empty" class="hidden text-center py-16 bg-white rounded-2xl border border-dashed border-stone-300">
         <p class="text-stone-600 font-semibold">No recipes match your current filters.</p>
@@ -160,7 +162,7 @@
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
           <div>
             <h2 class="text-xl font-bold text-stone-900">My Pantry Inventory</h2>
-            <p class="text-sm text-stone-500">Toggle items in or out of stock to immediately update recipe match percentages.</p>
+            <p class="text-sm text-stone-500">Toggle items in or out of stock to update match percentages. <strong>Click any ingredient</strong> to see every recipe you can make with it.</p>
           </div>
           <div id="pantry-summary-pill" class="text-xs font-semibold px-3 py-1.5 rounded-full bg-sage-50 text-sage-700 border border-sage-100">0 / 0 In Stock</div>
         </div>
@@ -198,8 +200,8 @@
           <button onclick="openRecipeForm()" class="px-4 py-2 bg-sage-600 hover:bg-sage-700 text-white text-sm font-semibold rounded-xl shadow-sm transition">+ New Recipe</button>
         </div>
       </div>
-      <div class="relative max-w-md mb-5">
-        <input id="box-search" type="text" placeholder="Search English or Arabic..." oninput="renderRecipeBox()" class="w-full px-4 py-2 bg-white border border-stone-200 rounded-xl text-sm" />
+      <div class="relative max-w-lg mb-5">
+        <input id="box-search" type="text" placeholder="Search recipes or ingredients (e.g., shrimp, garlic or بطاطس, فراخ)..." oninput="renderRecipeBox()" class="w-full px-4 py-2 bg-white border border-stone-200 rounded-xl text-sm" />
       </div>
       <div id="recipe-box-container" class="space-y-8"></div>
     </section>
@@ -259,7 +261,7 @@
 
   <footer class="border-t border-stone-200/80 bg-white/60 py-5 mb-16 md:mb-0">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-stone-500">
-      <p>FreshPrep PWA — Offline-ready &amp; saved locally (<code>freshprep_app_v13</code>).</p>
+      <p>FreshPrep PWA — Offline-ready &amp; saved locally (<code>freshprep_app_v14</code>).</p>
       <div class="flex flex-wrap items-center justify-center gap-2">
         <button id="btn-cache-scans" onclick="cacheAllScansOffline()" class="px-3 py-1.5 rounded-lg bg-sage-50 hover:bg-sage-100 border border-sage-200 text-sage-700 font-semibold transition">Save All Scans Offline</button>
         <button onclick="exportFullBackup()" class="px-3 py-1.5 rounded-lg bg-white hover:bg-stone-50 border border-stone-200 text-stone-700 font-semibold transition">Export Backup</button>
@@ -323,6 +325,7 @@
             <button onclick="adjustViewServings(1)" class="w-7 h-7 rounded-lg bg-white border border-stone-200 font-bold text-stone-700">+</button>
           </div>
         </div>
+        <div id="view-recipe-fasting-wrap" class="hidden rounded-xl bg-teal-50 border border-teal-200 px-3.5 py-2.5 text-xs font-semibold text-teal-800"></div>
         <div id="vr-ing-section">
           <h4 id="vr-ing-heading" class="text-sm font-bold uppercase tracking-wider text-stone-400 mb-3">Ingredients Checklist</h4>
           <ul id="view-recipe-ingredients" class="space-y-2"></ul>
@@ -377,6 +380,7 @@
             <label class="block text-xs font-semibold text-stone-600 mb-1">Category</label>
             <select id="rf-category" class="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm bg-white">
               <option value="Traditional">Traditional</option>
+              <option value="Fasting">Fasting (صيامي)</option>
               <option value="Meals">Meals</option>
               <option value="Seafood">Seafood</option>
               <option value="Soups & Sides">Soups &amp; Sides</option>
@@ -409,9 +413,20 @@
             <input id="rf-scan" type="text" placeholder="scans/..." class="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm" />
           </div>
         </div>
-        <div>
-          <label class="block text-xs font-semibold text-stone-600 mb-1">Video / Recipe URL (YouTube, Instagram Reel, or Website)</label>
-          <input id="rf-video" type="url" placeholder="https://www.instagram.com/yummy.foodbymenna/... or https://natashaskitchen.com/..." class="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm" />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-semibold text-stone-600 mb-1">Video / Recipe URL (YouTube, Instagram Reel, or Website)</label>
+            <input id="rf-video" type="url" placeholder="https://www.instagram.com/yummy.foodbymenna/... or https://natashaskitchen.com/..." class="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-stone-600 mb-1">Fasting / Syami (صيامي)</label>
+            <select id="rf-fasting" class="w-full px-3 py-2 border border-stone-200 rounded-xl text-sm bg-white">
+              <option value="">Not Fasting (فطاري)</option>
+              <option value="vegan">Syami • Vegan (صيامي نباتي)</option>
+              <option value="seafood">Syami • Seafood (صيامي سمك)</option>
+              <option value="adaptable">Can be made Syami (يمكن عمله صيامي)</option>
+            </select>
+          </div>
         </div>
         <div>
           <label class="block text-xs font-semibold text-stone-600 mb-2">Tags</label>
@@ -496,6 +511,7 @@
         <select id="slot-pick-cat" onchange="renderSlotPickList()" class="px-2.5 py-2 border border-stone-200 rounded-xl text-xs font-semibold bg-white">
           <option value="All">All</option>
           <option value="Traditional">Traditional</option>
+          <option value="Fasting">Fasting (صيامي)</option>
           <option value="Favorites">♥ Favorites</option>
           <option value="Meals">Meals</option>
           <option value="Seafood">Seafood</option>
@@ -507,6 +523,24 @@
         </select>
       </div>
       <div id="slot-pick-list" class="p-3 overflow-y-auto flex-1 space-y-1.5"></div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL: WHAT CAN I MAKE WITH [PANTRY ITEM]? ==================== -->
+  <div id="modal-pantry-recipes" class="fixed inset-0 z-50 hidden bg-stone-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl shadow-xl border border-stone-200 max-w-2xl w-full max-h-[85vh] flex flex-col overflow-hidden animate-fade">
+      <div class="px-6 py-4 border-b border-stone-100 flex items-start justify-between gap-4">
+        <div>
+          <h3 id="pr-modal-title" class="text-lg font-bold text-stone-900">Recipes with Ingredient</h3>
+          <p id="pr-modal-subtitle" class="text-xs text-stone-500 mt-0.5"></p>
+        </div>
+        <button onclick="closeModal('modal-pantry-recipes')" class="p-2 rounded-xl hover:bg-stone-100 text-stone-400 hover:text-stone-700 text-xl leading-none">&times;</button>
+      </div>
+      <div class="px-6 py-3 border-b border-stone-100 bg-stone-50/60 flex flex-wrap items-center justify-between gap-2">
+        <div id="pr-modal-filters" class="flex flex-wrap items-center gap-1.5"></div>
+        <button id="pr-open-in-find" class="text-xs font-semibold text-sage-700 hover:underline">Open in Find Meals &rarr;</button>
+      </div>
+      <div id="pr-modal-list" class="p-4 overflow-y-auto flex-1 space-y-2"></div>
     </div>
   </div>
 
@@ -523,8 +557,8 @@
   </div>
 
   <script>
-    const STORAGE_KEY = 'freshprep_app_v13';
-    const ALL_TAGS = ['Egyptian', 'Menna IG', 'Healthy', 'High Protein', 'Quick', 'Baked', 'Grilled', 'Seafood', 'Pasta', 'Rice', 'Slow Cooker', 'One-Pan', 'Bread', 'Baking', 'Dessert', 'Sauce', 'Traditional', 'Weight Loss'];
+    const STORAGE_KEY = 'freshprep_app_v14';
+    const ALL_TAGS = ['Egyptian', 'Fasting', 'Menna IG', 'Healthy', 'High Protein', 'Quick', 'Baked', 'Grilled', 'Seafood', 'Pasta', 'Rice', 'Slow Cooker', 'One-Pan', 'Bread', 'Baking', 'Dessert', 'Sauce', 'Traditional', 'Weight Loss'];
     const PANTRY_CATS = ['All', 'Protein', 'Produce', 'Grains & Pasta', 'Pantry & Spices', 'Dairy & Fridge'];
     const CATEGORY_ORDER = ['Traditional', 'Meals', 'Seafood', 'Soups & Sides', 'Baked Goods & Breads', 'Desserts', 'Sauces, Dips & Marinades', 'Menna'];
 
@@ -591,7 +625,10 @@
     let matchFilter = 'all';
     let selectedTag = 'All';
     let pantryCatFilter = 'All';
-    let expandedBoxFolder = null; // null | 'Traditional' | 'Menna'
+    let expandedBoxFolder = null; // null | 'Traditional' | 'Fasting' | 'Favorites' | 'Menna'
+    let fastingSubFilter = 'all'; // 'all' | 'vegan' | 'seafood' | 'adaptable'
+    let pantryModalIngredient = '';
+    let pantryModalFilter = 'all'; // 'all' | 'ready' | 'close' | 'fasting'
     let viewRecipeId = null;
     let viewServings = 4;
     let viewLang = 'en';
@@ -680,7 +717,7 @@
       const hasLocal = !!localStorage.getItem(STORAGE_KEY);
       if (!hasLocal) showBanner('Loading recipes from <code>recipes.json</code>…');
       try {
-        const res = await fetch('recipes.json?v=13', { cache: 'no-cache' });
+        const res = await fetch('recipes.json?v=14', { cache: 'no-cache' });
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         if (!Array.isArray(data)) throw new Error('Invalid recipes.json format');
@@ -760,8 +797,160 @@
 
     function normalize(str) { return (str || '').trim().toLowerCase(); }
 
+    // Bilingual & plural synonym groups for smart ingredient search and pantry matching
+    const INGREDIENT_SYNONYMS = [
+      ['chicken', 'chick', 'فراخ', 'دجاج', 'دبابيس'],
+      ['beef', 'steak', 'meat', 'لحم', 'لحمة', 'ستيك'],
+      ['shrimp', 'prawn', 'جمبري'],
+      ['salmon', 'سلمون', 'سالمون'],
+      ['fish', 'tilapia', 'سمك', 'فيليه'],
+      ['egg', 'eggs', 'بيض', 'بيضة'],
+      ['yogurt', 'زبادي'],
+      ['milk', 'لبن', 'حليب'],
+      ['parmesan', 'cheese', 'جبن', 'جبنة', 'بارميزان'],
+      ['butter', 'ghee', 'زبدة', 'سمن', 'سمنة'],
+      ['rice', 'basmati', 'أرز', 'ارز', 'رز'],
+      ['pasta', 'penne', 'fettuccine', 'lasagna', 'lasagne', 'مكرونة', 'مكرونه', 'باستا'],
+      ['flour', 'دقيق'],
+      ['yeast', 'خميرة'],
+      ['sugar', 'سكر'],
+      ['olive oil', 'oil', 'زيت'],
+      ['broth', 'stock', 'مرقة', 'شوربة'],
+      ['tomato', 'tomatoes', 'طماطم', 'صلصة'],
+      ['soy sauce', 'soy', 'صويا'],
+      ['tahini', 'طحينة'],
+      ['garlic', 'ثوم', 'توم'],
+      ['lemon', 'lime', 'ليمون', 'لمون'],
+      ['potato', 'potatoes', 'بطاطس'],
+      ['carrot', 'carrots', 'جزر'],
+      ['broccoli', 'بروكلي'],
+      ['spinach', 'سبانخ'],
+      ['parsley', 'cilantro', 'بقدونس', 'كزبرة'],
+      ['cumin', 'كمون'],
+      ['coriander', 'كزبرة'],
+      ['paprika', 'بابريكا'],
+      ['cinnamon', 'قرفة'],
+      ['onion', 'onions', 'بصل'],
+      ['eggplant', 'باذنجان'],
+      ['lentil', 'lentils', '3ads', 'عدس'],
+      ['chickpea', 'chickpeas', 'hummus', 'hommos', 'حمص'],
+      ['okra', 'bamia', 'بامية'],
+      ['molokhia', 'ملوخية'],
+      ['kofta', 'كفتة', 'كفته'],
+      ['shawarma', 'شاورما'],
+      ['mushroom', 'mushrooms', 'مشروم']
+    ];
+
+    function expandSearchToken(term) {
+      const t = normalize(term);
+      if (!t) return [];
+      const variants = new Set([t]);
+      // Simple singular/plural stem
+      if (t.endsWith('es') && t.length > 4) variants.add(t.slice(0, -2));
+      if (t.endsWith('s') && t.length > 3) variants.add(t.slice(0, -1));
+      // For pantry labels like "Basmati / Egyptian rice" or "Salt & Black pepper", also add key words
+      t.split(/[\/,&()]+/).map(s => s.trim()).filter(s => s.length >= 3).forEach(part => {
+        variants.add(part);
+        const firstWord = part.split(/\s+/)[0];
+        if (firstWord && firstWord.length >= 3 && !['all', 'high', 'black', 'ground', 'greek', 'all-purpose'].includes(firstWord)) {
+          variants.add(firstWord);
+        }
+      });
+      // Add synonym equivalents
+      for (const group of INGREDIENT_SYNONYMS) {
+        if (group.some(g => variants.has(g) || t.includes(g))) {
+          group.forEach(g => variants.add(g));
+        }
+      }
+      return Array.from(variants);
+    }
+
+    function getRecipeSearchText(recipe) {
+      const parts = [
+        recipe.title || '',
+        recipe.altName || '',
+        recipe.category || '',
+        (recipe.tags || []).join(' '),
+        (recipe.ingredients || []).map(i => i.name || '').join(' '),
+        (recipe.ingredientsAr || []).join(' ')
+      ];
+      (recipe.versions || []).forEach(v => {
+        if (v.ingredients) parts.push(v.ingredients.map(i => i.name || '').join(' '));
+        if (v.ingredientsAr) parts.push(v.ingredientsAr.join(' '));
+      });
+      return normalize(parts.join(' '));
+    }
+
+    function getRecipeIngredientText(recipe) {
+      const parts = [
+        recipe.title || '',
+        recipe.altName || '',
+        (recipe.ingredients || []).map(i => i.name || '').join(' '),
+        (recipe.ingredientsAr || []).join(' ')
+      ];
+      (recipe.versions || []).forEach(v => {
+        if (v.ingredients) parts.push(v.ingredients.map(i => i.name || '').join(' '));
+        if (v.ingredientsAr) parts.push(v.ingredientsAr.join(' '));
+      });
+      return normalize(parts.join(' '));
+    }
+
+    function parseSearchTerms(raw) {
+      return (raw || '').split(',').map(s => s.trim()).filter(Boolean);
+    }
+
+    function recipeMatchesSearch(recipe, rawQuery) {
+      const terms = parseSearchTerms(rawQuery);
+      if (!terms.length) return { matched: true, matchedTerms: [] };
+      const hay = getRecipeSearchText(recipe);
+      const matchedTerms = [];
+      for (const term of terms) {
+        const variants = expandSearchToken(term);
+        const hit = variants.some(v => hay.includes(v));
+        if (!hit) return { matched: false, matchedTerms: [] };
+        matchedTerms.push(term);
+      }
+      return { matched: true, matchedTerms };
+    }
+
+    function getRecipesUsingPantryItem(pantryName) {
+      const variants = expandSearchToken(pantryName);
+      return state.recipes
+        .filter(r => {
+          const hay = getRecipeIngredientText(r);
+          return variants.some(v => hay.includes(v));
+        })
+        .map(r => ({ recipe: r, ...getRecipeMatchInfo(r) }))
+        .sort((a, b) => b.pct - a.pct);
+    }
+
+    function removeSearchTerm(termToRemove) {
+      const input = document.getElementById('find-search');
+      const remaining = parseSearchTerms(input.value).filter(t => normalize(t) !== normalize(termToRemove));
+      input.value = remaining.join(', ');
+      renderFindMeals();
+    }
+
     function isFavorite(id) {
       return Array.isArray(state.favorites) && state.favorites.includes(id);
+    }
+
+    function isFastingRecipe(r) {
+      return !!(r && (r.category === 'Fasting' || r.fastingType || (r.tags || []).includes('Fasting')));
+    }
+
+    function fastingBadgeHtml(r) {
+      if (!isFastingRecipe(r)) return '';
+      const t = r.fastingType || 'vegan';
+      if (t === 'seafood') return `<span class="px-2 py-0.5 rounded-full bg-cyan-50 text-cyan-800 border border-cyan-200 text-[10px] font-semibold">Syami &bull; Seafood</span>`;
+      if (t === 'adaptable') return `<span class="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 text-[10px] font-semibold">Can be Syami</span>`;
+      return `<span class="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-semibold">Syami &bull; Vegan</span>`;
+    }
+
+    function setFastingSubFilter(val) {
+      fastingSubFilter = val;
+      renderFindMeals();
+      renderRecipeBox();
     }
 
     function toggleFavorite(id, ev) {
@@ -878,9 +1067,23 @@
     }
 
     function renderFindMeals() {
-      const search = normalize(document.getElementById('find-search').value);
+      const rawSearch = document.getElementById('find-search').value;
+      const searchTerms = parseSearchTerms(rawSearch);
+      const search = normalize(rawSearch);
       const cat = document.getElementById('find-category').value;
       const hideEx = document.getElementById('find-hide-excluded').checked;
+
+      // Render active multi-ingredient search pills
+      const termsBar = document.getElementById('find-active-terms');
+      if (searchTerms.length) {
+        termsBar.classList.remove('hidden');
+        termsBar.innerHTML = `<span class="text-[11px] font-semibold text-stone-500 mr-1">Searching by:</span>` +
+          searchTerms.map(t => `<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-sage-100 text-sage-800 text-xs font-semibold">${t} <button onclick="removeSearchTerm('${t.replace(/'/g,"\\'")}')" class="text-sage-600 hover:text-stone-900 font-bold leading-none">&times;</button></span>`).join('') +
+          `<button onclick="document.getElementById('find-search').value='';renderFindMeals();" class="text-[11px] font-semibold text-stone-400 hover:text-stone-700 ml-1 underline">Clear</button>`;
+      } else {
+        termsBar.classList.add('hidden');
+        termsBar.innerHTML = '';
+      }
 
       document.querySelectorAll('.match-filter-btn').forEach(btn => {
         const a = btn.dataset.match === matchFilter;
@@ -908,14 +1111,16 @@
       const filtered = enriched.filter(({ recipe, pct, missing }) => {
         if (cat === 'Favorites') {
           if (!isFavorite(recipe.id)) return false;
+        } else if (cat === 'Fasting') {
+          if (!isFastingRecipe(recipe)) return false;
+          if (fastingSubFilter !== 'all' && (recipe.fastingType || 'vegan') !== fastingSubFilter) return false;
         } else if (cat !== 'All' && recipe.category !== cat) return false;
         if (hideEx && recipe.excludedFlags && recipe.excludedFlags.length > 0) return false;
         if (matchFilter === 'ready' && pct !== 100) return false;
         if (matchFilter === 'close' && !(missing.length >= 1 && missing.length <= 2)) return false;
         if (selectedTag !== 'All' && !(recipe.tags || []).includes(selectedTag)) return false;
         if (search) {
-          const hay = normalize(recipe.title + ' ' + (recipe.altName || '') + ' ' + (recipe.ingredients || []).map(i => i.name).join(' '));
-          if (!hay.includes(search)) return false;
+          if (!recipeMatchesSearch(recipe, rawSearch).matched) return false;
         }
         return true;
       });
@@ -948,6 +1153,28 @@
                 </div>
                 <div class="mt-4 pt-3 border-t border-sage-100 flex items-center justify-between text-xs font-bold text-sage-700">
                   <span>Open Traditional</span>
+                  <span>&rarr;</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }
+        const fastingCount = state.recipes.filter(isFastingRecipe).length;
+        if (fastingCount > 0) {
+          folderTilesHtml += `
+            <article onclick="openCategoryInFind('Fasting')" class="bg-gradient-to-br from-teal-50 via-white to-emerald-50 rounded-2xl border-2 border-teal-300 hover:border-teal-500 shadow-sm hover:shadow-md transition cursor-pointer flex flex-col overflow-hidden">
+              <div class="p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div class="flex items-center justify-between gap-2 mb-3">
+                    <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-600 text-white">Category Folder</span>
+                    <span class="text-xs font-bold text-teal-700">${fastingCount} Recipes</span>
+                  </div>
+                  <h3 class="text-lg font-extrabold text-stone-900">Fasting (Syami)</h3>
+                  <p class="text-sm font-semibold text-teal-700 mt-0.5" dir="rtl">أكلات صيامي</p>
+                  <p class="text-xs text-stone-500 mt-2">Vegan Syami dishes, Seafood fasting meals, and family recipes easily adaptable to Syami.</p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-teal-100 flex items-center justify-between text-xs font-bold text-teal-700">
+                  <span>Open Fasting</span>
                   <span>&rarr;</span>
                 </div>
               </div>
@@ -999,13 +1226,27 @@
         }
       }
 
-      const backChipHtml = (cat === 'Traditional' || cat === 'Menna' || cat === 'Favorites') ? `
-        <div class="col-span-full flex items-center justify-between ${cat==='Traditional'?'bg-sage-50 border-sage-200':cat==='Favorites'?'bg-amberwarm-50 border-amberwarm-200':'bg-rose-50 border-rose-200'} border rounded-xl px-4 py-3">
-          <div>
-            <span class="text-sm font-extrabold text-stone-900">${cat === 'Traditional' ? 'Traditional (Family Classics)' : cat === 'Favorites' ? '♥ Favorites' : 'Menna (@yummy.foodbymenna)'}</span>
-            <span class="text-xs font-semibold ${cat==='Traditional'?'text-sage-700':cat==='Favorites'?'text-amberwarm-700':'text-rose-700'} ml-2">${filtered.length} recipes</span>
+      const fastingPillsHtml = (cat === 'Fasting') ? `
+        <div class="flex flex-wrap items-center gap-1.5 mt-2.5">
+          ${[
+            ['all', 'All Fasting'],
+            ['vegan', 'Vegan (صيامي نباتي)'],
+            ['seafood', 'Seafood (سمك)'],
+            ['adaptable', 'Can be Syami (يمكن عمله صيامي)']
+          ].map(([k, lbl]) => `<button onclick="setFastingSubFilter('${k}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition ${fastingSubFilter===k?'bg-teal-600 text-white border-teal-600':'bg-white text-teal-800 border-teal-200 hover:bg-teal-100'}">${lbl}</button>`).join('')}
+        </div>
+      ` : '';
+
+      const backChipHtml = (cat === 'Traditional' || cat === 'Fasting' || cat === 'Menna' || cat === 'Favorites') ? `
+        <div class="col-span-full ${cat==='Traditional'?'bg-sage-50 border-sage-200':cat==='Fasting'?'bg-teal-50 border-teal-200':cat==='Favorites'?'bg-amberwarm-50 border-amberwarm-200':'bg-rose-50 border-rose-200'} border rounded-xl px-4 py-3">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <span class="text-sm font-extrabold text-stone-900">${cat === 'Traditional' ? 'Traditional (Family Classics)' : cat === 'Fasting' ? 'Fasting — Syami Food (أكلات صيامي)' : cat === 'Favorites' ? '♥ Favorites' : 'Menna (@yummy.foodbymenna)'}</span>
+              <span class="text-xs font-semibold ${cat==='Traditional'?'text-sage-700':cat==='Fasting'?'text-teal-700':cat==='Favorites'?'text-amberwarm-700':'text-rose-700'} ml-2">${filtered.length} recipes</span>
+            </div>
+            <button onclick="fastingSubFilter='all';document.getElementById('find-category').value='All';renderFindMeals();" class="px-3 py-1.5 rounded-lg bg-white border ${cat==='Traditional'?'border-sage-200 hover:bg-sage-100 text-sage-700':cat==='Fasting'?'border-teal-200 hover:bg-teal-100 text-teal-700':cat==='Favorites'?'border-amberwarm-200 hover:bg-amberwarm-100 text-amberwarm-700':'border-rose-200 hover:bg-rose-100 text-rose-700'} text-xs font-semibold">&larr; Back to All Categories</button>
           </div>
-          <button onclick="document.getElementById('find-category').value='All';renderFindMeals();" class="px-3 py-1.5 rounded-lg bg-white border ${cat==='Traditional'?'border-sage-200 hover:bg-sage-100 text-sage-700':cat==='Favorites'?'border-amberwarm-200 hover:bg-amberwarm-100 text-amberwarm-700':'border-rose-200 hover:bg-rose-100 text-rose-700'} text-xs font-semibold">&larr; Back to All Categories</button>
+          ${fastingPillsHtml}
         </div>
       ` : '';
 
@@ -1030,7 +1271,7 @@
               ${recipe.altName ? `<p class="text-xs font-medium text-stone-500 mt-0.5" dir="rtl">${recipe.altName}</p>` : ''}
               <div class="flex flex-wrap gap-1.5 mt-2.5">
                 <span class="px-2 py-0.5 rounded-full bg-stone-100 text-stone-600 text-[10px] font-semibold">${recipe.category}</span>
-                ${scanBadge}${videoBadge}${exclBadge}
+                ${fastingBadgeHtml(recipe)}${scanBadge}${videoBadge}${exclBadge}
               </div>
               <div class="mt-3 pt-3 border-t border-stone-100">
                 ${isReady
@@ -1083,18 +1324,101 @@
         <button onclick="setPantryCat('${c}')" class="px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap border ${pantryCatFilter===c?'bg-sage-600 text-white border-sage-600':'bg-white text-stone-600 border-stone-200'}">${c}</button>
       `).join('');
       const list = state.pantry.filter(p => (pantryCatFilter==='All' || p.category===pantryCatFilter) && (!s || normalize(p.name).includes(s)));
-      document.getElementById('pantry-grid').innerHTML = list.map(p => `
-        <div class="bg-white rounded-xl border ${p.inStock?'border-sage-200':'border-stone-200 opacity-75'} px-4 py-3 flex items-center justify-between gap-2 shadow-xs">
+      document.getElementById('pantry-grid').innerHTML = list.map(p => {
+        const matchCount = getRecipesUsingPantryItem(p.name).length;
+        const safeName = p.name.replace(/'/g, "\\'");
+        return `
+        <div onclick="openPantryRecipesModal('${safeName}')" class="bg-white rounded-xl border ${p.inStock?'border-sage-200 hover:border-sage-400':'border-stone-200 opacity-75 hover:opacity-100'} px-4 py-3 flex items-center justify-between gap-2 shadow-xs hover:shadow-sm cursor-pointer transition">
           <div class="min-w-0">
             <div class="text-sm font-semibold ${p.inStock?'text-stone-900':'text-stone-400 line-through'} truncate">${p.name}</div>
-            <div class="text-[11px] text-stone-400">${p.category}</div>
+            <div class="flex items-center gap-2 mt-0.5">
+              <span class="text-[11px] text-stone-400">${p.category}</span>
+              <span class="text-[11px] font-semibold text-sage-600">&bull; ${matchCount} recipe${matchCount!==1?'s':''} &rarr;</span>
+            </div>
           </div>
-          <div class="flex items-center gap-2 shrink-0">
-            <button onclick="togglePantryItem('${p.id}')" class="text-[11px] font-semibold px-2.5 py-1 rounded-full ${p.inStock?'bg-sage-50 text-sage-700':'bg-stone-100 text-stone-500'}">${p.inStock?'In Stock':'Out'}</button>
+          <div class="flex items-center gap-2 shrink-0" onclick="event.stopPropagation()">
+            <button onclick="togglePantryItem('${p.id}')" class="text-[11px] font-semibold px-2.5 py-1 rounded-full ${p.inStock?'bg-sage-50 text-sage-700 hover:bg-sage-100':'bg-stone-100 text-stone-500 hover:bg-stone-200'}">${p.inStock?'In Stock':'Out'}</button>
             <button onclick="removePantryItem('${p.id}')" class="text-stone-300 hover:text-red-500 text-base leading-none">&times;</button>
           </div>
         </div>
+      `;
+      }).join('');
+    }
+
+    function openPantryRecipesModal(ingName) {
+      pantryModalIngredient = ingName;
+      pantryModalFilter = 'all';
+      renderPantryRecipesModal();
+      openModal('modal-pantry-recipes');
+    }
+
+    function setPantryModalFilter(f) {
+      pantryModalFilter = f;
+      renderPantryRecipesModal();
+    }
+
+    function openPantryIngInFindMeals(ingName) {
+      closeModal('modal-pantry-recipes');
+      document.getElementById('find-search').value = ingName;
+      document.getElementById('find-category').value = 'All';
+      matchFilter = 'all';
+      selectedTag = 'All';
+      switchTab('find');
+    }
+
+    function renderPantryRecipesModal() {
+      const allMatches = getRecipesUsingPantryItem(pantryModalIngredient);
+      const readyCount = allMatches.filter(x => x.pct === 100).length;
+      const closeCount = allMatches.filter(x => x.missing.length >= 1 && x.missing.length <= 2).length;
+      const fastCount = allMatches.filter(x => isFastingRecipe(x.recipe)).length;
+
+      document.getElementById('pr-modal-title').textContent = 'What can I make with "' + pantryModalIngredient + '"?';
+      document.getElementById('pr-modal-subtitle').textContent = allMatches.length + ' matching recipe' + (allMatches.length!==1?'s':'') + ' ranked by your pantry stock';
+      document.getElementById('pr-open-in-find').onclick = () => openPantryIngInFindMeals(pantryModalIngredient);
+
+      document.getElementById('pr-modal-filters').innerHTML = [
+        ['all', `All (${allMatches.length})`],
+        ['ready', `100% Ready (${readyCount})`],
+        ['close', `Missing 1–2 (${closeCount})`],
+        ['fasting', `Fasting (${fastCount})`]
+      ].map(([k, lbl]) => `
+        <button onclick="setPantryModalFilter('${k}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition ${pantryModalFilter===k?'bg-sage-600 text-white border-sage-600':'bg-white text-stone-600 border-stone-200 hover:bg-stone-100'}">${lbl}</button>
       `).join('');
+
+      const shown = allMatches.filter(({ recipe, pct, missing }) => {
+        if (pantryModalFilter === 'ready') return pct === 100;
+        if (pantryModalFilter === 'close') return missing.length >= 1 && missing.length <= 2;
+        if (pantryModalFilter === 'fasting') return isFastingRecipe(recipe);
+        return true;
+      });
+
+      const listEl = document.getElementById('pr-modal-list');
+      if (!shown.length) {
+        listEl.innerHTML = '<div class="text-center py-10 text-sm text-stone-400">No recipes match this filter for "' + pantryModalIngredient + '".</div>';
+        return;
+      }
+
+      listEl.innerHTML = shown.map(({ recipe, pct, missing }) => {
+        const isReady = pct === 100;
+        return `
+          <div class="rounded-xl border border-stone-200 hover:border-sage-300 bg-white p-3.5 flex items-center justify-between gap-3 transition">
+            <div class="min-w-0 flex-1 cursor-pointer" onclick="closeModal('modal-pantry-recipes');openViewRecipe('${recipe.id}')">
+              <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${isReady?'bg-sage-100 text-sage-800':'bg-amberwarm-100 text-amberwarm-700'}">${isReady?'100% Ready':pct+'% Match'}</span>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-stone-100 text-stone-600">${recipe.category}</span>
+                ${fastingBadgeHtml(recipe)}
+              </div>
+              <div class="text-sm font-bold text-stone-900 truncate hover:text-sage-700">${recipe.title}</div>
+              ${recipe.altName ? `<div class="text-xs text-stone-500 truncate" dir="rtl">${recipe.altName}</div>` : ''}
+              ${!isReady ? `<div class="text-[11px] text-amberwarm-700 truncate mt-0.5">Missing (${missing.length}): ${missing.slice(0,3).map(m=>m.name).join(', ')}${missing.length>3?'…':''}</div>` : `<div class="text-[11px] text-sage-600 font-medium mt-0.5">All ingredients in stock!</div>`}
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button onclick="closeModal('modal-pantry-recipes');openViewRecipe('${recipe.id}')" class="px-2.5 py-1.5 rounded-lg border border-stone-200 hover:border-sage-400 text-xs font-semibold text-stone-700">View</button>
+              <button onclick="closeModal('modal-pantry-recipes');openPlanPick('${recipe.id}')" title="Add to 4-Week Planner" class="w-7 h-7 rounded-lg bg-sage-600 hover:bg-sage-700 text-white font-bold text-base leading-none flex items-center justify-center">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
     }
 
     // ==================== TAB 3: RECIPE BOX ====================
@@ -1127,7 +1451,7 @@
           <div class="flex items-start justify-between gap-2 mb-2">
             <div class="flex flex-wrap gap-1.5">
               <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-sage-50 text-sage-700">${r.category}</span>
-              ${scanBadge}${videoBadge}${exclBadge}
+              ${fastingBadgeHtml(r)}${scanBadge}${videoBadge}${exclBadge}
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
               <button onclick="toggleFavorite('${r.id}', event)" title="${isFavorite(r.id)?'Remove from Favorites':'Add to Favorites'}" class="w-7 h-7 rounded-lg border ${isFavorite(r.id)?'bg-rose-50 border-rose-200 text-rose-600':'bg-white border-stone-200 text-stone-400 hover:text-rose-500 hover:border-rose-200'} text-sm leading-none flex items-center justify-center transition">${isFavorite(r.id)?'&#9829;':'&#9825;'}</button>
@@ -1150,28 +1474,45 @@
     }
 
     function renderRecipeBox() {
-      const s = normalize(document.getElementById('box-search').value);
-      const list = state.recipes.filter(r => !s || normalize(r.title + ' ' + (r.altName||'') + ' ' + (r.category||'')).includes(s));
+      const rawS = document.getElementById('box-search').value;
+      const s = normalize(rawS);
+      const list = state.recipes.filter(r => !s || recipeMatchesSearch(r, rawS).matched);
       const container = document.getElementById('recipe-box-container');
       if (!state.boxGrouped) {
         if (expandedBoxFolder) {
-          const folderList = expandedBoxFolder === 'Favorites'
-            ? list.filter(r => isFavorite(r.id))
-            : list.filter(r => r.category === expandedBoxFolder);
+          let folderList = [];
+          if (expandedBoxFolder === 'Favorites') folderList = list.filter(r => isFavorite(r.id));
+          else if (expandedBoxFolder === 'Fasting') folderList = list.filter(r => isFastingRecipe(r) && (fastingSubFilter === 'all' || (r.fastingType || 'vegan') === fastingSubFilter));
+          else folderList = list.filter(r => r.category === expandedBoxFolder);
           const isTrad = expandedBoxFolder === 'Traditional';
+          const isFast = expandedBoxFolder === 'Fasting';
           const isFav = expandedBoxFolder === 'Favorites';
-          container.innerHTML = `
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${isTrad?'bg-sage-50 border-sage-200':isFav?'bg-amberwarm-50 border-amberwarm-200':'bg-rose-50 border-rose-200'} border rounded-2xl px-5 py-4 mb-5">
-              <div>
-                <h3 class="text-lg font-extrabold text-stone-900">${isFav?'♥ ':''}${expandedBoxFolder} <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isTrad?'bg-sage-600':isFav?'bg-amberwarm-600':'bg-rose-600'} text-white ml-1">${folderList.length}</span></h3>
-                <p class="text-xs ${isTrad?'text-sage-700':isFav?'text-amberwarm-700':'text-rose-700'} font-medium mt-0.5">${isTrad ? 'Family traditional recipes with scans &amp; everyday go-to meals' : isFav ? 'Your favorited recipes (tap ♥ on any tile to add or remove)' : 'Instagram Reels from <a href="https://www.instagram.com/yummy.foodbymenna/" target="_blank" rel="noopener noreferrer" class="underline font-semibold">@yummy.foodbymenna</a>'}</p>
-              </div>
-              <button onclick="closeBoxFolder()" class="px-3.5 py-2 rounded-xl bg-white border ${isTrad?'border-sage-200 hover:bg-sage-100 text-sage-700':isFav?'border-amberwarm-200 hover:bg-amberwarm-100 text-amberwarm-700':'border-rose-200 hover:bg-rose-100 text-rose-700'} text-xs font-semibold self-start sm:self-auto">&larr; Back to All Recipes</button>
+          const fastPills = isFast ? `
+            <div class="flex flex-wrap items-center gap-1.5 mt-3">
+              ${[
+                ['all', 'All Fasting'],
+                ['vegan', 'Vegan (صيامي نباتي)'],
+                ['seafood', 'Seafood (سمك)'],
+                ['adaptable', 'Can be Syami (يمكن عمله صيامي)']
+              ].map(([k, lbl]) => `<button onclick="setFastingSubFilter('${k}')" class="px-2.5 py-1 rounded-lg text-xs font-semibold border transition ${fastingSubFilter===k?'bg-teal-600 text-white border-teal-600':'bg-white text-teal-800 border-teal-200 hover:bg-teal-100'}">${lbl}</button>`).join('')}
             </div>
-            ${folderList.length ? `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${folderList.map(boxCardHtml).join('')}</div>` : `<div class="text-center py-12 bg-white rounded-2xl border border-dashed border-stone-300 text-sm text-stone-500">No favorites yet — click the ♡ icon on any recipe tile to save it here.</div>`}
+          ` : '';
+          container.innerHTML = `
+            <div class="${isTrad?'bg-sage-50 border-sage-200':isFast?'bg-teal-50 border-teal-200':isFav?'bg-amberwarm-50 border-amberwarm-200':'bg-rose-50 border-rose-200'} border rounded-2xl px-5 py-4 mb-5">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                <div>
+                  <h3 class="text-lg font-extrabold text-stone-900">${isFav?'♥ ':''}${isFast?'Fasting — Syami (أكلات صيامي)':expandedBoxFolder} <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isTrad?'bg-sage-600':isFast?'bg-teal-600':isFav?'bg-amberwarm-600':'bg-rose-600'} text-white ml-1">${folderList.length}</span></h3>
+                  <p class="text-xs ${isTrad?'text-sage-700':isFast?'text-teal-700':isFav?'text-amberwarm-700':'text-rose-700'} font-medium mt-0.5">${isTrad ? 'Family traditional recipes with scans &amp; everyday go-to meals' : isFast ? 'Vegan Syami, Seafood fasting dishes &amp; Syami-adaptable family recipes' : isFav ? 'Your favorited recipes (tap ♥ on any tile to add or remove)' : 'Instagram Reels from <a href="https://www.instagram.com/yummy.foodbymenna/" target="_blank" rel="noopener noreferrer" class="underline font-semibold">@yummy.foodbymenna</a>'}</p>
+                </div>
+                <button onclick="fastingSubFilter='all';closeBoxFolder()" class="px-3.5 py-2 rounded-xl bg-white border ${isTrad?'border-sage-200 hover:bg-sage-100 text-sage-700':isFast?'border-teal-200 hover:bg-teal-100 text-teal-700':isFav?'border-amberwarm-200 hover:bg-amberwarm-100 text-amberwarm-700':'border-rose-200 hover:bg-rose-100 text-rose-700'} text-xs font-semibold self-start sm:self-auto">&larr; Back to All Recipes</button>
+              </div>
+              ${fastPills}
+            </div>
+            ${folderList.length ? `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${folderList.map(boxCardHtml).join('')}</div>` : `<div class="text-center py-12 bg-white rounded-2xl border border-dashed border-stone-300 text-sm text-stone-500">No recipes match this filter.</div>`}
           `;
         } else if (!s) {
           const tradCount = list.filter(r => r.category === 'Traditional').length;
+          const fastCount = list.filter(isFastingRecipe).length;
           const favCount = list.filter(r => isFavorite(r.id)).length;
           const mennaCount = list.filter(r => r.category === 'Menna').length;
           const others = list.filter(r => r.category !== 'Traditional' && r.category !== 'Menna');
@@ -1188,6 +1529,23 @@
               </div>
               <div class="mt-4 pt-3 border-t border-sage-100 flex items-center justify-between text-xs font-bold text-sage-700">
                 <span>Open Traditional</span>
+                <span>&rarr;</span>
+              </div>
+            </div>
+          ` : '';
+          const fastTile = fastCount ? `
+            <div onclick="openBoxFolder('Fasting')" class="bg-gradient-to-br from-teal-50 via-white to-emerald-50 rounded-2xl border-2 border-teal-300 hover:border-teal-500 shadow-sm hover:shadow-md transition cursor-pointer p-5 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-3">
+                  <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-teal-600 text-white">Category Folder</span>
+                  <span class="text-xs font-bold text-teal-700">${fastCount} recipes</span>
+                </div>
+                <h3 class="text-lg font-extrabold text-stone-900">Fasting (Syami)</h3>
+                <p class="text-sm font-semibold text-teal-700 mt-0.5" dir="rtl">أكلات صيامي</p>
+                <p class="text-xs text-stone-500 mt-2">Vegan Syami, Seafood fasting meals &amp; Syami-adaptable dishes.</p>
+              </div>
+              <div class="mt-4 pt-3 border-t border-teal-100 flex items-center justify-between text-xs font-bold text-teal-700">
+                <span>Open Fasting</span>
                 <span>&rarr;</span>
               </div>
             </div>
@@ -1226,12 +1584,13 @@
               </div>
             </div>
           ` : '';
-          container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${tradTile}${favTile}${mennaTile}${others.map(boxCardHtml).join('')}</div>`;
+          container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${tradTile}${fastTile}${favTile}${mennaTile}${others.map(boxCardHtml).join('')}</div>`;
         } else {
           container.innerHTML = `<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${list.map(boxCardHtml).join('')}</div>`;
         }
       } else {
         const favList = list.filter(r => isFavorite(r.id));
+        const fastList = list.filter(isFastingRecipe);
         const groups = {};
         list.forEach(r => { (groups[r.category || 'Meals'] = groups[r.category || 'Meals'] || []).push(r); });
         const orderedCats = [
@@ -1244,7 +1603,13 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${favList.map(boxCardHtml).join('')}</div>
           </div>
         ` : '';
-        container.innerHTML = favSectionHtml + orderedCats.map(cat => `
+        const fastSectionHtml = fastList.length ? `
+          <div>
+            <h3 class="text-base font-bold text-teal-800 mb-3 flex items-center gap-2">Fasting / Syami (أكلات صيامي) <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-teal-100 text-teal-800">${fastList.length}</span></h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${fastList.map(boxCardHtml).join('')}</div>
+          </div>
+        ` : '';
+        container.innerHTML = favSectionHtml + fastSectionHtml + orderedCats.map(cat => `
           <div>
             <h3 class="text-base font-bold text-stone-900 mb-3 flex items-center gap-2">${cat} <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-stone-200/70 text-stone-600">${groups[cat].length}</span></h3>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">${groups[cat].map(boxCardHtml).join('')}</div>
@@ -1304,8 +1669,18 @@
       document.getElementById('view-recipe-badges').innerHTML = `
         <span class="px-2.5 py-0.5 rounded-full text-xs font-bold ${pct===100?'bg-sage-100 text-sage-700':'bg-amberwarm-100 text-amberwarm-700'}">${pct===100?'100% Ready':pct+'% Match'}</span>
         <span class="px-2 py-0.5 rounded-full text-[11px] font-semibold bg-stone-100 text-stone-600">${r.category}</span>
+        ${fastingBadgeHtml(r)}
         ${r.source ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-stone-50 text-stone-500 border border-stone-200">${r.source}</span>` : ''}
       `;
+      const fWrap = document.getElementById('view-recipe-fasting-wrap');
+      if (fWrap) {
+        if (r.fastingNote) {
+          fWrap.textContent = '🌿 ' + r.fastingNote;
+          fWrap.classList.remove('hidden');
+        } else {
+          fWrap.classList.add('hidden');
+        }
+      }
       document.getElementById('view-recipe-title').textContent = r.title;
       document.getElementById('view-recipe-alt').textContent = r.altName || '';
       const favBtn = document.getElementById('view-btn-fav');
@@ -1494,6 +1869,7 @@
         document.getElementById('rf-protein').value = r.protein || '30g';
         document.getElementById('rf-scan').value = (r.versions && r.versions[0]) ? r.versions[0].scan : '';
         document.getElementById('rf-video').value = r.videoUrl || '';
+        document.getElementById('rf-fasting').value = r.fastingType || (r.category === 'Fasting' ? 'vegan' : '');
         document.getElementById('rf-ingredients-ar').value = (r.ingredientsAr || []).join('\n');
         document.getElementById('rf-instructions').value = r.instructions || '';
         document.getElementById('rf-instructions-ar').value = r.instructionsAr || '';
@@ -1555,6 +1931,8 @@
         instructionsAr: document.getElementById('rf-instructions-ar').value.trim(),
         notes: document.getElementById('rf-notes').value.trim(),
         videoUrl: document.getElementById('rf-video').value.trim(),
+        fastingType: document.getElementById('rf-fasting').value || (document.getElementById('rf-category').value === 'Fasting' ? 'vegan' : ''),
+        fastingNote: existing ? (existing.fastingNote || '') : '',
         versions: existing && existing.versions && existing.versions.length
           ? existing.versions.map((v,i)=> i===0 && scanVal ? {...v, scan: scanVal} : v)
           : (scanVal ? [{label:'Original Scan', scan: scanVal, notes:''}] : [])
@@ -1665,6 +2043,8 @@
       const filtered = state.recipes.filter(r => {
         if (cat === 'Favorites') {
           if (!isFavorite(r.id)) return false;
+        } else if (cat === 'Fasting') {
+          if (!isFastingRecipe(r)) return false;
         } else if (cat !== 'All' && r.category !== cat) return false;
         if (s && !normalize(r.title + ' ' + (r.altName || '') + ' ' + r.category).includes(s)) return false;
         return true;

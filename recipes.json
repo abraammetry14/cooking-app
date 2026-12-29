@@ -498,7 +498,8 @@
       "toumiya",
       "garlic sauce",
       "dip",
-      "Middle Eastern"
+      "Middle Eastern",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -668,7 +669,9 @@
       }
     ],
     "id": "r4",
-    "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DfCWFhmRXTT/"
+    "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DfCWFhmRXTT/",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use oil, cornstarch, garlic & lemon/vinegar (omit yogurt/mayo) / يُعمل صيامي بدون زبادي أو مايونيز"
   },
   {
     "title": "Meat Shawarma",
@@ -937,7 +940,8 @@
       "sauce",
       "shawarma",
       "tahini",
-      "yogurt"
+      "yogurt",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -1066,7 +1070,9 @@
         "instructionsAr": "تُخلط المكونات: 3 ملاعق كبيرة زبادي + 1 ملعقة كبيرة طحينة + 1 ملعقة كبيرة مايونيز + بقدونس + ملح + عصير نصف ليمونة + ثوم بودرة."
       }
     ],
-    "id": "r6"
+    "id": "r6",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use tahini + vegan mayo or vegan yogurt / يُعمل صيامي بالطحينة والمايونيز الصيامي"
   },
   {
     "title": "Baklava & Syrup",
@@ -1085,7 +1091,8 @@
       "Baking Note",
       "Syrup",
       "Dessert Base",
-      "Quick"
+      "Quick",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -1243,7 +1250,9 @@
         "instructionsAr": "يُخلط 1 كوب ماء + 1½ كوب سكر + 1 ملعقة صغيرة عصير ليمون + قليل من الفانيليا ← يُغلى على النار لمدة حوالي 5 دقائق."
       }
     ],
-    "id": "r7"
+    "id": "r7",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: brush with oil or vegan ghee/butter / يُعمل صيامي بالزيت أو السمن النباتي"
   },
   {
     "title": "Baladi Bread (Egyptian Flatbread)",
@@ -1261,7 +1270,8 @@
       "Bread",
       "Whole Wheat",
       "Baking",
-      "Baladi Bread"
+      "Baladi Bread",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -1469,7 +1479,9 @@
         "instructionsAr": "١- في حلة العجان: 500gm white flour + whole wheat flour 500gm ثم نقلب جيداً.\n٢- في معيار السوائل: 1 TBsp salt + 1.5 TBsp yeast + 1 tsp sugar ثم أضف 1/2 كوب ماء دافئ (ليس ساخناً).\n٣- أضف (٢) إلى (١).\n٤- استخدم أداة العجن (Hook tool) في العجان.\n٥- شغّل العجان على سرعة ١.\n٦- أضف ٢ ونصف كوب ماء دافئ.\n٧- بعد ذلك يمكن الانتقال إلى سرعة ٢ (وهذه هي السرعة القصوى).\n٨- اعجن حتى القوام المطلوب، وتأكد من تنظيف حواف الحلة بالـ scraper أثناء العجن (يمكنك إضافة ١ ملعقة كبيرة ماء).\n٩- (القوام المطلوب:) تكون طرية ومتلزقش في الإيد وبعدين نديها كام ضربة كمان.\n١٠- نضغط عليها في الحلة ونغطيها بـ saran wrap ونتركها ساعة للتخمير.\n١١- نخلط شوية ردة ودقيق أسمر.\n١٢- اضغط على العجينة ولمها، افرش ردة على الـ Counter.\n١٣- ضع ردة على اليدين وقسّم العجينة إلى كرات ≈ ١٢٥ جم.\n١٤- غطّها بـ saran wrap واتركها لبعض الوقت."
       }
     ],
-    "id": "r8"
+    "id": "r8",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Banana Bread with Chocolate Chips (Patty)",
@@ -1486,7 +1498,8 @@
       "banana bread",
       "chocolate chips",
       "baking",
-      "glaze"
+      "glaze",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -1616,7 +1629,9 @@
         "notes": "Page 2 of 2 (glaze & Arabic stand-mixer method continuation for Banana Bread from Scan_20261221_214934.jpg)"
       }
     ],
-    "id": "r9"
+    "id": "r9",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: swap eggs for flax eggs, use oil & dairy-free chocolate chips / يُعمل صيامي ببديل البيض والزيت"
   },
   {
     "title": "Mama's Cake",
@@ -2758,7 +2773,8 @@
       "Egyptian",
       "Bread",
       "Traditional",
-      "Baking"
+      "Baking",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -2795,7 +2811,9 @@
         "notes": "Handwritten Qurban recipe PDF."
       }
     ],
-    "id": "r18"
+    "id": "r18",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Meat Marinades (Beef, Chicken, Pork)",
@@ -2953,7 +2971,8 @@
       "vegan-option",
       "chocolate",
       "cinnamon",
-      "egyptian"
+      "egyptian",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -3031,7 +3050,9 @@
         "notes": "Full single-page recipe (cake + chocolate glaze)"
       }
     ],
-    "id": "r20"
+    "id": "r20",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — omit optional eggs for strict Syami / صيامي نباتي (بدون بيض)"
   },
   {
     "title": "Chocolate Chip Cookies",
@@ -3125,7 +3146,8 @@
     "tags": [
       "rice pudding",
       "egyptian",
-      "dessert"
+      "dessert",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -3177,7 +3199,9 @@
         "notes": "Full single-page recipe"
       }
     ],
-    "id": "r22"
+    "id": "r22",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: make with coconut, almond, or oat milk / يُعمل صيامي بلبن جوز الهند أو اللوز"
   },
   {
     "title": "Spiced Rice with Meat & Nuts / Roz bil Khalta (Yellow Basmati Rice)",
@@ -3399,7 +3423,8 @@
     "tags": [
       "noodles",
       "quick",
-      "Asian"
+      "Asian",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -3463,7 +3488,9 @@
         "notes": "Full handwritten page"
       }
     ],
-    "id": "r25"
+    "id": "r25",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use vegetable broth & oil / يُعمل صيامي بمرقة خضار"
   },
   {
     "title": "Amish Baked Oatmeal Recipe",
@@ -3480,7 +3507,8 @@
       "breakfast",
       "baked",
       "oats",
-      "make-ahead"
+      "make-ahead",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -3542,7 +3570,9 @@
         "notes": "Full printed recipe page (1/1)"
       }
     ],
-    "id": "r26"
+    "id": "r26",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use plant milk, oil & flax egg / يُعمل صيامي بحليب نباتي وزيت"
   },
   {
     "title": "Teriyaki Chicken with Carrots",
@@ -3671,7 +3701,8 @@
       "potatoes",
       "baked",
       "fasting-friendly",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion",
@@ -3736,7 +3767,9 @@
         "notes": "Full handwritten page"
       }
     ],
-    "id": "r28"
+    "id": "r28",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — use oil/water as noted for Syami / صيامي نباتي بالزيت"
   },
   {
     "title": "Grilled Chicken Drumsticks (Stovetop) — Menna Recipe IG",
@@ -3859,7 +3892,8 @@
       "seafood",
       "marinade",
       "baked",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion",
@@ -3935,7 +3969,9 @@
         "notes": "Full single-page recipe"
       }
     ],
-    "id": "r30"
+    "id": "r30",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "title": "Roz Moamar (Egyptian Baked Rice with Chicken) — Menna's Method",
@@ -4036,7 +4072,8 @@
       "freekeh",
       "pressure cooker",
       "side dish",
-      "egyptian"
+      "egyptian",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -4073,7 +4110,9 @@
         "notes": "Full single-page recipe"
       }
     ],
-    "id": "r32"
+    "id": "r32",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — cook with oil & water/veggie broth / صيامي نباتي"
   },
   {
     "title": "Chicken Breast Marinade for Grilling",
@@ -4379,7 +4418,8 @@
       "pita",
       "shamy bread",
       "baking",
-      "Middle Eastern"
+      "Middle Eastern",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -4454,7 +4494,9 @@
         "notes": "Full single-page recipe"
       }
     ],
-    "id": "r36"
+    "id": "r36",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Spiced Cashew-Tomato Chicken Curry / Butter Chicken (Untitled)",
@@ -4610,7 +4652,8 @@
       "pasta sauce",
       "pink sauce",
       "creamy",
-      "Italian"
+      "Italian",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -4669,7 +4712,9 @@
         "notes": "Ingredients list only (no instructions on page)"
       }
     ],
-    "id": "r38"
+    "id": "r38",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use olive oil & plant-based cream / يُعمل صيامي بزيت وكريمة نباتي"
   },
   {
     "title": "Blended Mint Lemonade",
@@ -4686,7 +4731,8 @@
       "Drink",
       "Beverage",
       "Egyptian",
-      "Quick"
+      "Quick",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -4738,7 +4784,9 @@
         "notes": "Single page recipe"
       }
     ],
-    "id": "r39"
+    "id": "r39",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Hommos Sham (Halabesa)",
@@ -4754,7 +4802,8 @@
     "tags": [
       "Egyptian",
       "Vegan",
-      "Soup"
+      "Soup",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -4828,7 +4877,9 @@
         "notes": "Single page recipe"
       }
     ],
-    "id": "r40"
+    "id": "r40",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Hawawshi (Mama's Method)",
@@ -5460,7 +5511,8 @@
     "tags": [
       "pasta",
       "egyptian",
-      "broth"
+      "broth",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -5502,7 +5554,9 @@
         "notes": "Middle section (2 of 3 recipes on page)"
       }
     ],
-    "id": "r48"
+    "id": "r48",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: toast in oil & cook with vegetable broth / يُعمل صيامي بالزيت ومرقة الخضار"
   },
   {
     "title": "Milk Bread Dough / Batter",
@@ -5592,7 +5646,8 @@
     "tags": [
       "pasta",
       "vodka sauce",
-      "italian"
+      "italian",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -5661,7 +5716,9 @@
         "notes": "Top half (ingredients only)"
       }
     ],
-    "id": "r50"
+    "id": "r50",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use olive oil & plant-based cream / يُعمل صيامي بكريمة نباتي"
   },
   {
     "title": "Honey Garlic Soy Chicken Marinade (Chick)",
@@ -5738,7 +5795,8 @@
       "calamari",
       "shrimp",
       "tagine",
-      "egyptian"
+      "egyptian",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -5827,7 +5885,9 @@
         "notes": "Full page"
       }
     ],
-    "id": "r52"
+    "id": "r52",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "title": "Shrimp Fajita Fettuccine",
@@ -5845,7 +5905,8 @@
       "fajita",
       "fettuccine",
       "pasta",
-      "seafood"
+      "seafood",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion",
@@ -5925,7 +5986,9 @@
         "notes": "Top half"
       }
     ],
-    "id": "r53"
+    "id": "r53",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use olive oil/plant cream for dairy-free Syami / صيامي سمك (بزيت أو كريمة نباتي)"
   },
   {
     "title": "Rice Kofta Red Sauce",
@@ -5942,7 +6005,8 @@
       "sauce",
       "rice kofta",
       "tomato sauce",
-      "egyptian"
+      "egyptian",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -6004,7 +6068,9 @@
         "notes": "Bottom half"
       }
     ],
-    "id": "r54"
+    "id": "r54",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Stew in the Pressure Cooker (Presto)",
@@ -6022,7 +6088,8 @@
       "Pressure Cooker",
       "Stew",
       "Beef",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -6071,7 +6138,9 @@
         "notes": "Top section (1 of 4 on page)"
       }
     ],
-    "id": "r55"
+    "id": "r55",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: omit meat & cook with oil and vegetable broth / يُعمل صيامي بدون لحمة وبمرقة خضار"
   },
   {
     "title": "Chicken Avocado Salad",
@@ -6190,7 +6259,8 @@
       "Egyptian",
       "Soup",
       "Lentils",
-      "Vegetarian"
+      "Vegetarian",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -6280,7 +6350,9 @@
         "notes": "Full page"
       }
     ],
-    "id": "r57"
+    "id": "r57",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — use oil & water/veggie broth / صيامي نباتي"
   },
   {
     "title": "Hommos Dip",
@@ -6297,7 +6369,8 @@
       "Dip",
       "Hummus",
       "Middle Eastern",
-      "Vegetarian"
+      "Vegetarian",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -6339,7 +6412,9 @@
         "notes": "Full page"
       }
     ],
-    "id": "r58"
+    "id": "r58",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Ww 5 Points - Coconut Shrimp",
@@ -6356,7 +6431,8 @@
       "Seafood",
       "Shrimp",
       "Baked",
-      "Weight Watchers"
+      "Weight Watchers",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -6414,7 +6490,9 @@
       }
     ],
     "id": "r59",
-    "videoUrl": "http://www.food.com/recipe/ww-5-points-coconut-shrimp-131127"
+    "videoUrl": "http://www.food.com/recipe/ww-5-points-coconut-shrimp-131127",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use plant milk/egg-free batter if strict / صيامي (مأكولات بحرية)"
   },
   {
     "title": "Chocolate Cake (Mama)",
@@ -6652,7 +6730,8 @@
       "seafood",
       "fish",
       "baked",
-      "tilapia"
+      "tilapia",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -6721,7 +6800,9 @@
         "notes": "Top half"
       }
     ],
-    "id": "r63"
+    "id": "r63",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "title": "Crab Meat Pasta",
@@ -6737,7 +6818,8 @@
     "tags": [
       "seafood",
       "crab",
-      "pasta"
+      "pasta",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion",
@@ -6822,7 +6904,9 @@
         "notes": "Bottom half"
       }
     ],
-    "id": "r64"
+    "id": "r64",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use olive oil/plant cream for dairy-free Syami / صيامي سمك (بدون ألبان)"
   },
   {
     "title": "Kebab Halla (Egyptian Braised Beef with Onions)",
@@ -6940,7 +7024,8 @@
     "tags": [
       "rice",
       "potato",
-      "side dish"
+      "side dish",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -6992,7 +7077,9 @@
         "notes": "Top half"
       }
     ],
-    "id": "r67"
+    "id": "r67",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — use oil / صيامي نباتي"
   },
   {
     "title": "Eggplant with Garlic & Vinegar Sauce (Daka)",
@@ -7009,7 +7096,8 @@
       "egyptian",
       "eggplant",
       "daka",
-      "side dish"
+      "side dish",
+      "Fasting"
     ],
     "excludedFlags": [
       "raw tomato",
@@ -7070,7 +7158,9 @@
         "notes": "Bottom half"
       }
     ],
-    "id": "r68"
+    "id": "r68",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Stuffed Zucchini or Bell Pepper (Mahshi)",
@@ -7089,7 +7179,8 @@
       "zucchini",
       "bell pepper",
       "rice",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion",
@@ -7185,7 +7276,9 @@
         "notes": "Single page"
       }
     ],
-    "id": "r69"
+    "id": "r69",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use oil & vegetable broth (no meat) / يُعمل صيامي بالزيت ومرقة الخضار"
   },
   {
     "title": "Stuffed Grape Leaves",
@@ -7204,7 +7297,8 @@
       "grape leaves",
       "beef",
       "rice",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -7268,7 +7362,9 @@
         "notes": "Single page"
       }
     ],
-    "id": "r70"
+    "id": "r70",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use olive oil & vegetable broth (no meat) / يُعمل صيامي بزيت الزيتون ومرقة الخضار"
   },
   {
     "title": "Penne Bashamel (Mama)",
@@ -7450,7 +7546,8 @@
       "rice",
       "seafood",
       "mama",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -7494,7 +7591,9 @@
         "notes": "Full page"
       }
     ],
-    "id": "r73"
+    "id": "r73",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "title": "Boiled Shrimp (Mama's Way)",
@@ -7512,7 +7611,8 @@
       "seafood",
       "boiled",
       "mama",
-      "Traditional"
+      "Traditional",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion",
@@ -7577,7 +7677,9 @@
         "notes": "Full page (rotated 90° clockwise)"
       }
     ],
-    "id": "r74"
+    "id": "r74",
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "title": "Petit Four (Butter Cookies)",
@@ -8584,7 +8686,8 @@
       "salad",
       "watermelon",
       "summer",
-      "no-cook"
+      "no-cook",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -8638,7 +8741,9 @@
         "notes": "Full page (Magazine page 75, June 2018)"
       }
     ],
-    "id": "r86"
+    "id": "r86",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: omit cotija cheese / يُعمل صيامي بدون جبن"
   },
   {
     "title": "Spicy Slow Cooker Beef & Bell Pepper",
@@ -9148,7 +9253,8 @@
       "cilantro",
       "lime",
       "side dish",
-      "copycat"
+      "copycat",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -9195,7 +9301,9 @@
         "notes": "Top half of page (cutout pasted on lined sheet)"
       }
     ],
-    "id": "r92"
+    "id": "r92",
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Tender Beef Kabobs (Shashlik) Recipe",
@@ -9463,7 +9571,8 @@
       "Egyptian",
       "Dessert",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/Dg-AxgOoTEB/",
@@ -9481,7 +9590,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r97",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: omit milk powder & prepare with plant milk / يُعمل صيامي بدون لبن بودرة ومع حليب نباتي"
   },
   {
     "title": "Egyptian Eggah (Menna IG)",
@@ -9625,7 +9736,8 @@
     "tags": [
       "Egyptian",
       "Healthy",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/Dgr-iu-qsbo/",
@@ -9643,7 +9755,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r101",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use plant-based batter & oil / يُعمل صيامي بعجينة نباتية"
   },
   {
     "title": "Pickled Turnips / Left Mekhalel (Menna IG)",
@@ -9657,7 +9771,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DgpaeeqKsTN/",
@@ -9675,7 +9790,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r102",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Shrimp Pasta (Menna IG)",
@@ -9690,7 +9807,8 @@
       "Seafood",
       "Pasta",
       "Quick",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/Dgm1RDzK5xI/",
@@ -9708,7 +9826,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r103",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use oil/tomato or plant-based sauce / صيامي (مأكولات بحرية)"
   },
   {
     "title": "Feast Basmati Rice with Dates, Nuts & Caramelized Onions (Menna IG)",
@@ -9723,7 +9843,8 @@
       "Egyptian",
       "Rice",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -9743,7 +9864,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r104",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use oil & vegetable broth / يُعمل صيامي بالزيت ومرقة الخضار"
   },
   {
     "title": "Roast Beef / Cold Meat with Sauce (Menna IG)",
@@ -9825,7 +9948,8 @@
       "Dessert",
       "Quick",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DgTIduRRvYt/",
@@ -9843,7 +9967,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r107",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: cook with oil & coconut/almond milk / يُعمل صيامي بالزيت وحليب نباتي"
   },
   {
     "title": "Air Fryer Garlic & Herb Chicken Drumsticks (Menna IG)",
@@ -9895,7 +10021,8 @@
       "Egyptian",
       "Healthy",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DgCxlNOxAnZ/",
@@ -9913,7 +10040,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r109",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "title": "Homemade Hadramout Mandi (Menna IG)",
@@ -9960,7 +10089,8 @@
     "tags": [
       "Seafood",
       "Quick",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/Df1761vxB5O/",
@@ -9978,7 +10108,9 @@
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
     "id": "r111",
     "source": "@yummy.foodbymenna (Instagram)",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use vegan mayo for Dynamite sauce / صيامي (بمايونيز صيامي)"
   },
   {
     "title": "Chicken Biryani / Chicken Tikka Masala (Menna IG)",
@@ -10103,7 +10235,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/C4QCeQksEq-/",
@@ -10119,7 +10252,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nيااااالهوي على الجمال دي اكتر اكله بحبها 🥰🥰 بتحبوا الباذنجان اكتر مسقعه و لا بالدقه و الخل و الثوم",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nيااااالهوي على الجمال دي اكتر اكله بحبها 🥰🥰 بتحبوا الباذنجان اكتر مسقعه و لا بالدقه و الخل و الثوم",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "id": "r116",
@@ -10169,7 +10304,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -10187,7 +10323,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nبتحبوا الباميه بطشه الثوم و الكزبره و لا من غير طشه زي حالاتي كدا ؟؟؟؟؟",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nبتحبوا الباميه بطشه الثوم و الكزبره و لا من غير طشه زي حالاتي كدا ؟؟؟؟؟",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: omit meat & cook with oil and vegetable broth / يُعمل صيامي بدون لحمة"
   },
   {
     "id": "r118",
@@ -10303,7 +10441,8 @@
       "Seafood",
       "Grilled",
       "Egyptian",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DfR4Wm2xg99/",
@@ -10319,7 +10458,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nمين اللي بيخاف يشوي السمك فالبيت ؟؟؟؟؟؟",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nمين اللي بيخاف يشوي السمك فالبيت ؟؟؟؟؟؟",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (سمك مشوي)"
   },
   {
     "id": "r122",
@@ -10335,7 +10476,8 @@
     "tags": [
       "Sauce",
       "Egyptian",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DfCWFhmRXTT/",
@@ -10351,7 +10493,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nطريقه الثوميه دي معتمداها بقالي سنين مش بغيرها و بتطلع والله خطيره بشهاده كل اللي جربها 😋😋",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nطريقه الثوميه دي معتمداها بقالي سنين مش بغيرها و بتطلع والله خطيره بشهاده كل اللي جربها 😋😋",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: starch + garlic + oil + vinegar/lemon (no dairy) / يُعمل صيامي بالنشا والزيت والثوم"
   },
   {
     "id": "r123",
@@ -10400,7 +10544,8 @@
     "tags": [
       "Seafood",
       "Pasta",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DexDTlXRzvW/",
@@ -10416,7 +10561,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nبصوا بقى طبق المكرونه دا والله من الاخر انتوا مش متخيلين جمال المكرونه و لا طعامه السالمون الاتنين أصلا مع بعض كومبو مش طبيعي 😋😋😋",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nبصوا بقى طبق المكرونه دا والله من الاخر انتوا مش متخيلين جمال المكرونه و لا طعامه السالمون الاتنين أصلا مع بعض كومبو مش طبيعي 😋😋😋",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use plant cream/olive oil / صيامي سمك (بكريمة نباتي)"
   },
   {
     "id": "r125",
@@ -10565,7 +10712,8 @@
       "Egyptian",
       "Dessert",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DeeYWk4Iaxr/",
@@ -10581,7 +10729,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nمين فاكر كوبايه البليله باللبن اللي كانت اجباري كل يوم الصبح قبل نزول المدرسه ؟؟؟؟؟؟",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nمين فاكر كوبايه البليله باللبن اللي كانت اجباري كل يوم الصبح قبل نزول المدرسه ؟؟؟؟؟؟",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: serve with warm coconut or almond milk / يُعمل صيامي بحليب نباتي"
   },
   {
     "id": "r130",
@@ -10693,7 +10843,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DeMWfOEoZdL/",
@@ -10709,7 +10860,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nشويه باذنجان مخلل فاتح شهيه طبيعي … أنا بعمله ساندوتشات في عيش بلدي سخن و اكله كدا لوحده 🙈",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nشويه باذنجان مخلل فاتح شهيه طبيعي … أنا بعمله ساندوتشات في عيش بلدي سخن و اكله كدا لوحده 🙈",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "id": "r134",
@@ -10725,7 +10878,8 @@
     "tags": [
       "Seafood",
       "Quick",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DeCFLP2oIuD/",
@@ -10741,7 +10895,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nدي من احلى الطرق اللي ممكن تعملوا بيها الجمبري بصوص خطير...",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nدي من احلى الطرق اللي ممكن تعملوا بيها الجمبري بصوص خطير...",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — use oil instead of butter / صيامي (بالزيت)"
   },
   {
     "id": "r135",
@@ -10756,7 +10912,8 @@
     "protein": "28g",
     "tags": [
       "Rice",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/Dd6VLdaoTp4/",
@@ -10772,7 +10929,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nأنا عملتها بالرز البسمتي الذهبي بتبقى احلى من الأبيض",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nأنا عملتها بالرز البسمتي الذهبي بتبقى احلى من الأبيض",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use oil & vegetable broth / يُعمل صيامي بالزيت ومرقة الخضار"
   },
   {
     "id": "r136",
@@ -10925,7 +11084,8 @@
       "Egyptian",
       "Dessert",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DdjKSzfIgMa/",
@@ -10941,7 +11101,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nهفضل كل سنه انزلكوا وصفه الحلاوه الطحينيه دي علشان والله بتطلع مظبوطه جدااا و احلى من الجاهزه و هتبطلوا تشتروها تاني...",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nهفضل كل سنه انزلكوا وصفه الحلاوه الطحينيه دي علشان والله بتطلع مظبوطه جدااا و احلى من الجاهزه و هتبطلوا تشتروها تاني...",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: swap milk powder for vegan milk/soy powder / يُعمل صيامي بلبن بودرة نباتي"
   },
   {
     "id": "r141",
@@ -11057,7 +11219,8 @@
     "tags": [
       "Seafood",
       "Egyptian",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DdTmTTPIJPJ/",
@@ -11073,7 +11236,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nموسم السردين يبدأ و نعمل بيه احلى وصفات 😋😋",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nموسم السردين يبدأ و نعمل بيه احلى وصفات 😋😋",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (سردين)"
   },
   {
     "id": "r145",
@@ -11124,7 +11289,8 @@
       "Egyptian",
       "Healthy",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -11142,7 +11308,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nسبحان الله السبانخ دي كانت بجد بتبقى عقاب لما ارجع من المدرسه و الاقي ماما عملاها دلوقتي بتهف عليا و بأكلها عادي",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nسبحان الله السبانخ دي كانت بجد بتبقى عقاب لما ارجع من المدرسه و الاقي ماما عملاها دلوقتي بتهف عليا و بأكلها عادي",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: omit meat & cook with oil and vegetable broth / يُعمل صيامي بدون لحمة"
   },
   {
     "id": "r147",
@@ -11223,7 +11391,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DcqitxlIIlL/",
@@ -11239,7 +11408,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nكفايه رز و مكرونه و جربوا الشعريه بالخلطه دي علشان متأكده انكوا هتدمنوها 😋😋",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nكفايه رز و مكرونه و جربوا الشعريه بالخلطه دي علشان متأكده انكوا هتدمنوها 😋😋",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: use oil & vegetable broth / يُعمل صيامي بالزيت ومرقة الخضار"
   },
   {
     "id": "r150",
@@ -11288,7 +11459,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DcbAAZpIvGi/",
@@ -11304,7 +11476,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nخللتوا الزيتون و لا لسا ؟؟؟؟؟؟",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nخللتوا الزيتون و لا لسا ؟؟؟؟؟؟",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "id": "r152",
@@ -11453,7 +11627,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -11471,7 +11646,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nهو مين اللي قال ان اللوبيا تتاكل في الشتا بس دي جميله اوي و بتتاكل في اي وقت ☺️",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nهو مين اللي قال ان اللوبيا تتاكل في الشتا بس دي جميله اوي و بتتاكل في اي وقت ☺️",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: omit meat & cook with oil and vegetable broth / يُعمل صيامي بدون لحمة"
   },
   {
     "id": "r157",
@@ -11519,7 +11696,8 @@
       "Seafood",
       "Healthy",
       "Rice",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DboONIjRFu8/",
@@ -11535,7 +11713,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nعملت سمك فيليه و جمبري و ارز بالجمبري و الشبت و سلطه كينوا بالمانجو و الجمبري و الافوكادو مش طبيعي جمالها",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nعملت سمك فيليه و جمبري و ارز بالجمبري و الشبت و سلطه كينوا بالمانجو و الجمبري و الافوكادو مش طبيعي جمالها",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "id": "r159",
@@ -11617,7 +11797,8 @@
     "tags": [
       "Seafood",
       "Egyptian",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DbYID97IVLH/",
@@ -11633,7 +11814,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nشويه جمبري و كابوريا من الاخر والله 😋😋",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nشويه جمبري و كابوريا من الاخر والله 😋😋",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (مأكولات بحرية)"
   },
   {
     "id": "r162",
@@ -11819,7 +12002,8 @@
       "Dessert",
       "Healthy",
       "Quick",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DabBIhhROeV/",
@@ -11835,7 +12019,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nالجو النار دا مش محتاج 10 popsicles من دول يفكوا الدنيا و كمان بمكون واحد و من غير سكر 😉",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nالجو النار دا مش محتاج 10 popsicles من دول يفكوا الدنيا و كمان بمكون واحد و من غير سكر 😉",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "id": "r168",
@@ -12145,7 +12331,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -12163,7 +12350,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nفي هنا حفله كشري اتفضلوا معانا 😍😍",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nفي هنا حفله كشري اتفضلوا معانا 😍😍",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "vegan",
+    "fastingNote": "Naturally Syami (Vegan) — صيامي نباتي"
   },
   {
     "id": "r178",
@@ -12179,7 +12368,8 @@
     "tags": [
       "Quick",
       "Rice",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DZapHV5ICL-/",
@@ -12195,7 +12385,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nادوني كدا افكار بتعملوا ايه ببواقي الرز البايت ☺️ ؟؟؟",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nادوني كدا افكار بتعملوا ايه ببواقي الرز البايت ☺️ ؟؟؟",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: sauté with oil & vegetables / يُعمل صيامي بالزيت والخضار"
   },
   {
     "id": "r179",
@@ -12244,7 +12436,8 @@
       "Egyptian",
       "Healthy",
       "Traditional",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [
       "onion"
@@ -12262,7 +12455,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nتعرفوا ان دي الطريقه الوحيده اللي حببتني في الفريك و خلتني اكله من كتر ماهو فعلا خطير لازم تجربوه 😋",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nتعرفوا ان دي الطريقه الوحيده اللي حببتني في الفريك و خلتني اكله من كتر ماهو فعلا خطير لازم تجربوه 😋",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: cook with oil & vegetable broth / يُعمل صيامي بالزيت ومرقة الخضار"
   },
   {
     "id": "r181",
@@ -12310,7 +12505,8 @@
     "tags": [
       "Seafood",
       "Egyptian",
-      "Menna IG"
+      "Menna IG",
+      "Fasting"
     ],
     "excludedFlags": [],
     "videoUrl": "https://www.instagram.com/yummy.foodbymenna/reel/DZADMN7oDKT/",
@@ -12326,7 +12522,9 @@
     "instructions": "Watch Menna's Instagram Reel for the full video recipe & measurements.\n\nOriginal caption:\nكفايه لحمه و فته بقى و نديها سمك و جمبري ☺️",
     "instructionsAr": "شاهد فيديو منة على إنستجرام للطريقة والمقادير الكاملة.\n\nوصف الفيديو:\nكفايه لحمه و فته بقى و نديها سمك و جمبري ☺️",
     "notes": "Source: @yummy.foodbymenna Instagram Reel",
-    "versions": []
+    "versions": [],
+    "fastingType": "seafood",
+    "fastingNote": "Syami Seafood — صيامي (سمك وجمبري)"
   },
   {
     "id": "r183",
@@ -12502,7 +12700,8 @@
     "tags": [
       "Egyptian",
       "Traditional",
-      "High Protein"
+      "High Protein",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -12550,7 +12749,9 @@
     "id": "r188",
     "category": "Traditional",
     "source": "Family Notes",
-    "notes": "Source: Family Notes (Samsung Notes Traditional Meal List)"
+    "notes": "Source: Family Notes (Samsung Notes Traditional Meal List)",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: cook molokhia in vegetable broth & garlic-coriander ta'sheya in oil / ملوخية صيامي بمرقة خضار وزيت"
   },
   {
     "title": "Loaded Nachos",
@@ -12563,7 +12764,8 @@
     "tags": [
       "Traditional",
       "Quick",
-      "Baked"
+      "Baked",
+      "Fasting"
     ],
     "excludedFlags": [],
     "ingredients": [
@@ -12601,7 +12803,9 @@
     "id": "r189",
     "category": "Traditional",
     "source": "Family Notes",
-    "notes": "Source: Family Notes (Samsung Notes Traditional Meal List)"
+    "notes": "Source: Family Notes (Samsung Notes Traditional Meal List)",
+    "fastingType": "adaptable",
+    "fastingNote": "Can be Syami: top chips with black beans, guacamole, salsa & vegan cheese / ناتشوز صيامي بالفاصوليا والجواكامولي والجبن الصيامي"
   },
   {
     "title": "Burger Sliders",

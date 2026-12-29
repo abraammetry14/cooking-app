@@ -1,4 +1,4 @@
-const SHELL_CACHE = 'freshprep-shell-v2';
+const SHELL_CACHE = 'freshprep-shell-v4';
 const SCANS_CACHE = 'freshprep-scans-v1';
 const RUNTIME_CACHE = 'freshprep-runtime-v1';
 
